@@ -3,8 +3,8 @@
 schema: 1
 release: 1.3.13
 channel: stable
-sequence: 54
+sequence: 55
 images:
   epilykos:
-    digest: sha256:d002e647b276bcb32fe8b813ab33296b9fcae85e01111fde1f9cb5cd58e2db1b
+    digest: sha256:796a7779629266562fd55e855744304a78fcc3409bf4c881a568bf8fa0d54d44
     source: irunmole/epilykos
